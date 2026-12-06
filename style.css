@@ -39,8 +39,7 @@ p{margin:0}
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
-.logo{width:34px;height:34px;border-radius:10px;background:var(--accent);display:grid;place-items:center}
-.logo svg{width:20px;height:20px}
+.logo{width:34px;height:34px;border-radius:9px;display:block}
 .nav{display:flex;gap:18px;margin-inline-start:auto;flex-wrap:wrap}
 .nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:10px 0}
 .nav a:hover{color:var(--ink)}
